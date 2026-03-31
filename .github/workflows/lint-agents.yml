@@ -15,6 +15,7 @@ on:
       - 'support/**'
       - 'spatial-computing/**'
       - 'specialized/**'
+      - 'devrel/**'
 
 jobs:
   lint:

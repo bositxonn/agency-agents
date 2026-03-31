@@ -21,7 +21,7 @@ AGENT_DIRS=(
   testing
   support
   spatial-computing
-  specialized
+  specialized devrel
 )
 
 REQUIRED_FRONTMATTER=("name" "description" "color")
